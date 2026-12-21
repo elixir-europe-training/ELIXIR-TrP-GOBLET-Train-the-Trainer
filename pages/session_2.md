@@ -627,3 +627,9 @@ Three frameworks - **Bloom's Taxonomy**, **KSAs**, and **SMART** - work together
 
 Feedback - both giving and receiving it well - turned out to be a practical skill in its own right, not just a nice-to-have, since so much of this session's own learning happened through peers reviewing each other's concept maps and mini-training deliveries.
 
+---
+
+## Session 2 - References
+
+<a name="references"></a>
+

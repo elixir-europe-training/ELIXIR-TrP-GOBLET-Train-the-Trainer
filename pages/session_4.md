@@ -397,7 +397,7 @@ Assessment of your own teaching isn't limited to tests or formal evaluations:
 - **Reflect on your own teaching experience** - self-assessment: what worked, what didn't, and why.
 - **Discuss with colleagues and friends** - peer input offers fresh perspectives and helps refine your approach.
 
-[^1]: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching.* Wiley. See also: The Glossary of Education Reform, [Formative Assessment](https://www.edglossary.org/formative-assessment/) and [Summative Assessment](https://www.edglossary.org/summative-assessment/).
+[^1]: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching.* Jossey-Bass. See also: The Glossary of Education Reform, [Formative Assessment](https://www.edglossary.org/formative-assessment/) and [Summative Assessment](https://www.edglossary.org/summative-assessment/).
 [^2]: Wiliam, D. (2007). Changing classroom practice. *Educational Leadership*, 65(4), 36-42. See also: Hattie, J. (2008). *Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement.* Routledge.
 [^3]: The Carpentries, [Building a Mental Model](https://carpentries.github.io/instructor-training/02-practice-learning.html#building-a-mental-model).
 [^4]: Cardona, A. (2021). Model for the evaluation of teaching practice (triangulated feedback). See also: Cohen, L., Manion, L., & Morrison, K. (2017). *Research Methods in Education* (8th ed.). Routledge; Kagan, D.M. (1990). Ways of evaluating teacher cognition. *Review of Educational Research*, 60(3).
@@ -477,6 +477,12 @@ A citation note: the source slides label these two examples "Principle 7" and "P
 ### Concluding the ELIXIR-GOBLET Train-the-Trainer course
 
 The first step to becoming a better trainer is attending this type of course in the first place - most of all, because it means you're already asking yourself *how*.
+
+---
+
+## Session 4 - References
+
+<a name="references"></a>
 
 
 

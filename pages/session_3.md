@@ -420,7 +420,7 @@ A few concrete aspects that shape this climate:
 - **Growth vs. fixed mindset.**[^10] Someone with a growth mindset sees intelligence and ability as learnable and capable of improving through effort; someone with a fixed mindset sees the same traits as stable and unchangeable. Communicating a growth mindset - that ability develops through effort - helps learners attribute setbacks to controllable factors (effort, strategy) rather than to stable traits ("I'm just not smart enough"), which shapes their expectancies for future success and their motivation to keep trying.
 
 {% capture tip_15 %}
-Recommended background reading before teaching this section: Lovett et al., *How Learning Works*, chapter 4 (on classroom climate), and the Carpentries Instructor Training episode on Equity, Inclusion, and Accessibility.[^11]
+Recommended background reading before teaching this section: Lovett et al., *How Learning Works*, chapter 4 (on classroom climate)[^13], and the Carpentries Instructor Training episode on Equity, Inclusion, and Accessibility.[^11]
 {% endcapture %}
 {% include admonition.html type="tip" title="For trainers running this session" content=tip_15 %}
 
@@ -521,12 +521,13 @@ Further resources for this session: *How Learning Works* (Ambrose et al., 2010);
 {% include admonition.html type="tip" title="For trainers running this session" content=tip_18 %}
 
 [^6]: Maehr, M.L., & Meyer, H. (1997). Understanding motivation and schooling: Where we've been, where we are, and where we need to go. *Educational Psychology Review*, 9(4), 371-409.
-[^7]: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching* (p. 76). Wiley.
+[^7]: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching* (p. 76). Jossey-Bass.
 [^8]: Wigfield, A., & Eccles, J.S. (2000). Expectancy-value theory of achievement motivation. *Contemporary Educational Psychology*, 25(1), 68-81.
 [^9]: Vygotsky, L.S. (1978). *Mind in Society: The Development of Higher Psychological Processes.* Harvard University Press.
 [^10]: Dweck, C.S. (2012). *Mindset: How You Can Fulfill Your Potential.* Constable & Robinson.
 [^11]: The Carpentries Instructor Training, [Equity, Inclusion, and Accessibility](https://carpentries.github.io/instructor-training/09-eia/index.html).
-[^12]: Redrawn from: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching.* Wiley.
+[^12]: Redrawn from: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching.* Jossey-Bass.
+[^13]: Lovett, M.C., Bridges, M.W., DiPietro, M., Ambrose, S.A., & Norman, M.K. (2023). *How Learning Works: Eight Research-Based Principles for Smart Teaching* (2nd ed.). Jossey-Bass.
 
 ---
 
@@ -541,5 +542,11 @@ Session 3 turned to the human side of training: how learners actually participat
 **Motivation turned out to have real structure**, not just "learners either want to learn or they don't." Three pillars - value, expectancy of self-efficacy, and a supportive environment - combine to produce recognisably different learner behaviors, from fully "motivated" down to "rejecting," "hopeless," "fragile," "evading," and "defiant." Since a trainer can genuinely influence all three pillars, this gives concrete levers to pull, rather than leaving motivation as something mysterious or entirely out of your hands.
 
 **And demotivation deserves as much attention as motivation itself.** Adult learners usually arrive already motivated - so very often, the most effective thing a trainer can do is simply avoid demotivating them: watch for stereotypes, dismissive language, and unsupportive dynamics, and lean instead into explicit prerequisites, a growth mindset, and genuine humility about your own expertise.
+
+---
+
+## Session 3 - References
+
+<a name="references"></a>
 
 

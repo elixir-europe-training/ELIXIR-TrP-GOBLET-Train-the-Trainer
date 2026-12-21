@@ -145,7 +145,7 @@ Both definitions are pointing at the same thing: permanence, plus a change in so
 
 ### Three key features of learning (Ambrose et al.)
 
-Ambrose and colleagues, in *How Learning Works* - first published in 2010 as *Seven Research-Based Principles for Smart Teaching*, then substantially updated in 2023 as *Eight Research-Based Principles for Smart Teaching* - break learning down into three features that are worth discussing one at a time - ideally with at least one concrete example per feature.[^2]
+Ambrose and colleagues, in *How Learning Works* - first published in 2010 as *Seven Research-Based Principles for Smart Teaching*[^2], then substantially updated in 2023 as *Eight Research-Based Principles for Smart Teaching*[^3] - break learning down into three features that are worth discussing one at a time - ideally with at least one concrete example per feature.
 
 #### 1. Learning is a process, not a product
 
@@ -199,7 +199,8 @@ A few points worth bringing into the discussion, if they don't come up naturally
 ---
 
 [^1]: Adapted from Seifert, K. & Sutton, R., *Educational Psychology* (Lumen Learning course).
-[^2]: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching.* Jossey-Bass. Updated as: Lovett, M.C., Bridges, M.W., DiPietro, M., Ambrose, S.A., & Norman, M.K. (2023). *How Learning Works: Eight Research-Based Principles for Smart Teaching* (2nd ed.). Jossey-Bass.
+[^2]: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching.* Jossey-Bass.
+[^3]: Lovett, M.C., Bridges, M.W., DiPietro, M., Ambrose, S.A., & Norman, M.K. (2023). *How Learning Works: Eight Research-Based Principles for Smart Teaching* (2nd ed.). Jossey-Bass.
 
 ---
 
@@ -256,7 +257,7 @@ These principles exist because trainers keep running into the same handful of fr
 - Why do they think they know more than they actually do?
 - Why do they keep using study strategies that don't work?
 
-Researchers who set out to answer exactly these questions (Ambrose et al., and later Lovett et al.) distilled their findings into a set of principles - seven in the first edition, expanded to eight in the second, with the later edition digging further into the social, emotional, and cultural dimensions of learning. These principles have turned out to generalise remarkably well: they hold up across disciplines, institution types, student populations, and cultures.[^1]
+Researchers who set out to answer exactly these questions (Ambrose et al.[^2], and later Lovett et al.[^3]) distilled their findings into a set of principles - seven in the first edition, expanded to eight in the second, with the later edition digging further into the social, emotional, and cultural dimensions of learning. These principles have turned out to generalise remarkably well: they hold up across disciplines, institution types, student populations, and cultures.
 
 Knowing these principles helps a trainer do three things:
 
@@ -292,15 +293,13 @@ Of everything that's out there, we've picked out **three learning models** that 
 
 The rest of Session 1 walks through each of these three in turn, and connects each one back to concrete implications for how you design and deliver instruction.
 
-[^1]: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching.* Jossey-Bass. Expanded in Lovett, M.C., Bridges, M.W., DiPietro, M., Ambrose, S.A., & Norman, M.K. (2023). *How Learning Works: Eight Research-Based Principles for Smart Teaching* (2nd ed.). Jossey-Bass.
-
 ---
 
 ## Session 1 - Part IV - Eight Evidence-Based Principles of Learning
 
 <a name="part-iv-evidence-based-principles"></a>
 
-These eight principles come from the 2023 edition of *How Learning Works* (Lovett, Bridges, DiPietro, Ambrose & Norman) - an update to the original seven-principle edition (Ambrose et al., 2010) that added a new principle on student diversity and dug further into the social and emotional dimensions of learning.[^1]
+These eight principles come from the 2023 edition of *How Learning Works* (Lovett, Bridges, DiPietro, Ambrose & Norman)[^3] - an update to the original seven-principle edition (Ambrose et al., 2010)[^2] that added a new principle on student diversity and dug further into the social and emotional dimensions of learning.
 
 Knowing these principles helps a trainer do three things: understand *why* a teaching approach is or isn't working, refine or invent approaches suited to a specific context, and transfer what works from one course or audience to another.
 
@@ -431,10 +430,6 @@ The most direct lever here: build in explicit moments of self-reflection during 
 
 ---
 
-[^1]: Ambrose, S.A., Bridges, M.W., DiPietro, M., Lovett, M.C., & Norman, M.K. (2010). *How Learning Works: Seven Research-Based Principles for Smart Teaching.* Jossey-Bass. Updated as: Lovett, M.C., Bridges, M.W., DiPietro, M., Ambrose, S.A., & Norman, M.K. (2023). *How Learning Works: Eight Research-Based Principles for Smart Teaching* (2nd ed.). Jossey-Bass.
-
----
-
 ## Session 1 - Part V - Six Strategies for Effective Learning
 
 <a name="part-v-six-learning-strategies"></a>
@@ -443,7 +438,7 @@ The most direct lever here: build in explicit moments of self-reflection during 
 
 It's worth being precise here, because the two words get blurred together in everyday speech: a [learning strategy](glossary.md#glossary-learning-strategy) is not a principle. A principle describes *why* something about learning works the way it does; a strategy is a concrete, practical technique built *on top of* those principles - something a learner or trainer can actually put into practice, grounded in evidence from the cognitive sciences.
 
-The six strategies below come from Weinstein & Sumeracki's *Understanding How We Learn*, also presented on their website and blog, [The Learning Scientists](https://www.learningscientists.org/).[^1] Each one works from two angles: how a *learner* can use it to study more effectively, and how a *trainer* can build it into how a session is run.
+The six strategies below come from Weinstein & Sumeracki's *Understanding How We Learn*, also presented on their website and blog, [The Learning Scientists](https://www.learningscientists.org/).[^4] Each one works from two angles: how a *learner* can use it to study more effectively, and how a *trainer* can build it into how a session is run.
 
 ---
 
@@ -503,7 +498,7 @@ Concept maps built from memory (rather than copied from a reference) are a good 
 
 ---
 
-[^1]: Weinstein, Y., & Sumeracki, M. (2018). *Understanding How We Learn: A Visual Guide*, illustrated by Oliver Caviglioli. Routledge. Also available as an ongoing website and blog at [learningscientists.org](https://www.learningscientists.org/).
+[^4]: Weinstein, Y., & Sumeracki, M. (2018). *Understanding How We Learn: A Visual Guide*, illustrated by Oliver Caviglioli. Routledge. Also available as an ongoing website and blog at [learningscientists.org](https://www.learningscientists.org/).
 
 ---
 
@@ -866,7 +861,7 @@ flowchart BT
     R[Remember] --> U[Understand] --> A[Apply] --> AN[Analyze] --> EV[Evaluate] --> C[Create]
 ```
 
-Originally developed in 1956 and substantially revised in 2001, the taxonomy gives trainers a genuinely practical tool: each level comes with a set of **action verbs** - observable, assessable behaviours characteristic of that level - which makes the taxonomy directly useful for writing Learning Outcomes, designing learning experiences, and assessing whether learning actually happened.[^1]
+Originally developed in 1956 and substantially revised in 2001, the taxonomy gives trainers a genuinely practical tool: each level comes with a set of **action verbs** - observable, assessable behaviours characteristic of that level - which makes the taxonomy directly useful for writing Learning Outcomes, designing learning experiences, and assessing whether learning actually happened.[^5]
 
 {% capture tip_30 %}
 Bloom's original taxonomy actually covers three domains - cognitive, affective, and psychomotor - but the cognitive domain (the six levels above) is by far the most widely used in course and curriculum design, and it's the one this session focuses on. It's also worth not treating the six levels as absolutely rigid or strictly linear: some versions of the taxonomy place *Create* (or "Synthesise," in older phrasing) differently in the hierarchy. Better to think of it as a continuum of increasing cognitive complexity than a fixed staircase.
@@ -944,7 +939,7 @@ Ask the group what implications they'd draw from this relationship, before givin
 
 ### Why Learning Outcomes come first
 
-Whenever you're using Bloom's Taxonomy in practice, the first and primary consideration is always the objective of instruction: the **Learning Outcomes**. A Learning Outcome is a statement of the knowledge, skills, and abilities (KSAs) a learner will be able to demonstrate on completing a learning experience - what they'll be able to *do* by the end, in terms a trainer can, in principle, actually assess.[^2]
+Whenever you're using Bloom's Taxonomy in practice, the first and primary consideration is always the objective of instruction: the **Learning Outcomes**. A Learning Outcome is a statement of the knowledge, skills, and abilities (KSAs) a learner will be able to demonstrate on completing a learning experience - what they'll be able to *do* by the end, in terms a trainer can, in principle, actually assess.[^6]
 
 ### Why the verb matters
 
@@ -966,8 +961,8 @@ Choosing the right verb for a Learning Outcome isn't a wording nitpick - it dire
 
 A quick closing connection, tying this model back to the [evidence-based principles](#part-iv-evidence-based-principles) covered earlier. The accompanying slide shows this visually: a Bloom's Taxonomy pyramid overlaid with the Dreyfus stages, illustrating how a learner climbs from novice toward competence. Prior knowledge - [P2](#part-iv-evidence-based-principles) - is what drives that climb: novices tend to sit at the lower Bloom's levels, experts at the higher ones, and prior knowledge is a large part of what bridges the two.
 
-[^1]: Bloom, B.S. (Ed.), with Engelhart, M.D., Furst, E.J., Hill, W.H., & Krathwohl, D.R. (1956). *Taxonomy of Educational Objectives, Handbook I: The Cognitive Domain.* David McKay. Revised in: Anderson, L.W., Krathwohl, D.R., Airasian, P.W., Cruikshank, K.A., Mayer, R.E., Pintrich, P.R., Raths, J., & Wittrock, M.C. (Eds.) (2001). *A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives.* Addison Wesley Longman.
-[^2]: See also: Stanford Center for Teaching and Learning, [Crafting Learning Outcomes](https://irds.stanford.edu/sites/g/files/sbiybj10071/f/clo.pdf).
+[^5]: Bloom, B.S. (Ed.), with Engelhart, M.D., Furst, E.J., Hill, W.H., & Krathwohl, D.R. (1956). *Taxonomy of Educational Objectives, Handbook I: The Cognitive Domain.* David McKay. Revised in: Anderson, L.W., Krathwohl, D.R., Airasian, P.W., Cruikshank, K.A., Mayer, R.E., Pintrich, P.R., Raths, J., & Wittrock, M.C. (Eds.) (2001). *A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives.* Addison Wesley Longman.
+[^6]: See also: Stanford Center for Teaching and Learning, [Crafting Learning Outcomes](https://irds.stanford.edu/sites/g/files/sbiybj10071/f/clo.pdf).
 
 ---
 
@@ -1011,3 +1006,9 @@ As a trainer, almost everything covered in this session comes back to one practi
 ### Where we go from here
 
 Session 1 was intentionally the most theoretical of the four sessions in this course - the goal was to build a shared conceptual foundation. The sessions that follow build directly on it, turning these models and principles into concrete decisions about course design, active learning, and assessment and feedback.
+
+---
+
+## Session 1 - References
+
+<a name="references"></a>
