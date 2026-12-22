@@ -79,7 +79,7 @@ There's no single right order for this list - the point of the reflection is to 
 
 ### The training life cycle
 
-This session is built around a simplified version of the training life cycle developed by the ELIXIR training platform.[^1]
+This session is built around a simplified version of the training life cycle developed by the ELIXIR Training Platform.[^1]
 
 ```mermaid
 flowchart LR
