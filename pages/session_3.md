@@ -264,7 +264,7 @@ Classify the list of active learning strategies (in the shared doc) into: Practi
 
 Share your experience - which have you actually practiced? Which do you know but never practiced? Which don't you know at all?
 {% endcapture %}
-{% include admonition.html type="question" title="Challenge 3.4 - Evaluate strategies for active learning (4 min + 7 min discussion, alone)" content=challenge_classify_active_learning_strategies %}
+{% include admonition.html type="question" title="Challenge - Evaluate strategies for active learning (4 min + 7 min discussion, alone)" content=challenge_classify_active_learning_strategies %}
 
 {% capture tip_11 %}
 Follow with a Q&A session and discussion.
@@ -485,7 +485,7 @@ Read, in the shared doc, the strategies to increase learner motivation and avoid
 
 As a group, pick one or more strategies from one of the three pillars (value, expectancy, environment). Think of a concrete example of what you could actually do or say to implement that strategy in the classroom, for discussion with the whole group.
 {% endcapture %}
-{% include admonition.html type="question" title="Challenge 3.8 - Strategies to improve motivation (10 min in groups + 10 min discussion)" content=challenge_motivation_strategies %}
+{% include admonition.html type="question" title="Challenge - Strategies to improve motivation (10 min in groups + 10 min discussion)" content=challenge_motivation_strategies %}
 
 A concrete list of strategies to draw on for this challenge - several of which should look familiar from [Session 1](session_1.md#challenge_avoid_overload) and from the "other supporting practices" discussed earlier in this session:
 
