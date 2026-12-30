@@ -2,6 +2,7 @@
 title: What is the ELIXIR-GOBLET Train-the-Trainer course?
 redirect_from:
   - /chapters/about/
+contributors: [Patricia Palagi, Allegra Via, Junhao Chen]
 ---
 
 ## About this handbook
@@ -62,7 +63,7 @@ Participants also explore evidence-based learning strategies, including:
 
 These strategies help trainers think about how to support learning beyond simple exposure to content.
 
-Finally, the session introduces **Bloom’s Taxonomy** as a way to classify different levels of cognitive complexity, from remembering and understanding to applying, analysing, evaluating, and creating. This taxonomy helps trainers align learning outcomes, activities, and assessments with the level of learning they want participants to achieve.
+Finally, the session introduces **Bloom's Taxonomy** as a way to classify different levels of cognitive complexity, from remembering and understanding to applying, analysing, evaluating, and creating. This taxonomy helps trainers align learning outcomes, activities, and assessments with the level of learning they want participants to achieve.
 
 For TtT instructors, this session is an opportunity to help participants connect learning theory to their own experience as trainers and learners. The emphasis should be on making the theory practical and usable.
 
@@ -104,7 +105,7 @@ For TtT instructors, this session is highly practical. Participants work on thei
 
 The third session focuses on learner engagement and active learning. It encourages trainers to think beyond lecturing and to design training that requires learners to participate, practise, reflect, and interact.
 
-A central theme of this session is the shift from the trainer as the **“sage on the stage”** to the trainer as the **“guide on the side”**. This does not mean that trainers should never explain or present information. Rather, it means that effective training should create opportunities for learners to actively work with the material.
+A central theme of this session is the shift from the trainer as the **"sage on the stage"** to the trainer as the **"guide on the side"**. This does not mean that trainers should never explain or present information. Rather, it means that effective training should create opportunities for learners to actively work with the material.
 
 Participants reflect on a range of active learning strategies, such as:
 
@@ -120,7 +121,7 @@ These approaches help learners process information, apply new ideas, and learn f
 
 The session also addresses motivation. For learners to engage meaningfully, they need to perceive value in the learning goal, believe that they can succeed, and feel that the learning environment is supportive. These elements are closely connected to learner confidence, participation, and persistence.
 
-TtT participants are also encouraged to consider how trainers can unintentionally demotivate learners. This includes the use of diminishing language, assumptions about learners’ prior knowledge, and behaviours that may reinforce stereotype threat or impostor feelings.
+TtT participants are also encouraged to consider how trainers can unintentionally demotivate learners. This includes the use of diminishing language, assumptions about learners' prior knowledge, and behaviours that may reinforce stereotype threat or impostor feelings.
 
 For TtT instructors, this session is especially important because the course itself should model active learning. Participants should experience the kinds of activities they are being encouraged to use, and they should have opportunities to reflect on how and why those activities work and in which contexts can work.
 
@@ -132,11 +133,11 @@ The final core session focuses on assessment and feedback as essential parts of 
 
 Assessment is presented not only as a way to judge whether learning has taken place, but also as a way to support learning while it is happening. Participants are introduced to the distinction between **formative assessment** and **summative assessment**.
 
-**Formative assessment** takes place during the learning process. Its purpose is to provide information that can help both learners and trainers adjust what they are doing. Examples include sticky notes, minute cards, quick polls, quizzes, exercises, group check-ins, and techniques such as the “fist of five”.
+**Formative assessment** takes place during the learning process. Its purpose is to provide information that can help both learners and trainers adjust what they are doing. Examples include sticky notes, minute cards, quick polls, quizzes, exercises, group check-ins, and techniques such as the "fist of five".
 
 **Summative assessment** takes place at the end of a course or learning activity. Its purpose is to evaluate achievement against defined criteria or benchmarks.
 
-The session emphasises the importance of frequent feedback. Because attention and engagement can fluctuate during training, trainers should build in regular opportunities to check understanding, refocus learners, and identify areas of difficulty. Short feedback loops help trainers respond to learners’ needs before problems become too large.
+The session emphasises the importance of frequent feedback. Because attention and engagement can fluctuate during training, trainers should build in regular opportunities to check understanding, refocus learners, and identify areas of difficulty. Short feedback loops help trainers respond to learners' needs before problems become too large.
 
 Participants also discuss how to receive and use feedback on their own teaching. Negative or critical feedback can be difficult to hear, but it can also be a valuable source of information for reflective practice. TtT encourages trainers to approach feedback not as a personal attack, but as an opportunity to improve their training design and facilitation.
 
@@ -178,8 +179,10 @@ This course is designed for those with little or no teaching experience. An inte
 
 By the end of this course, learners will be able to:
 
-1. <span style="color: red;"> List to be updated soon...</span>
-2. 
+1. **Explain** core principles, models, and evidence-based strategies of how people learn and how they inform classroom practice.
+2. **Design** and **plan** a training session or course using backward instructional design, SMART learning outcomes, concept mapping, and structured lesson plans.
+3. **Identify** and **apply** active learning and motivational strategies to foster learner participation, engagement, and an inclusive training environment.
+4. **Differentiate** formative and summative assessment, **use** frequent formative feedback techniques during training, and **reflect** on feedback to improve teaching practice.
 
 <i class="fa-solid fa-users"></i> **Target Audience**
 
@@ -210,7 +213,7 @@ This project has received funding from ELIXIR-EXCELERATE, ELIXIR-STEERS and the 
 
 Please cite as:
 
-  1. Allegra Via, Patricia M. Palagi, et all. Zenodo. 
+  1. Palagi, P., & Via, A. (2026). *ELIXIR-GOBLET Train-the-Trainer (TtT) Handbook* (v1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.21703554](https://doi.org/10.5281/zenodo.21703554)
 
 
 ---
